@@ -1,0 +1,31 @@
+# User Constraint File (UCF) Mapping logical entities to physical CPLD silicon pins 
+ 
+# ----------------- Target Execution Output (LED Array) --------- 
+NET "led0" LOC = "P13"; 
+NET "led1" LOC = "P14"; 
+NET "led2" LOC = "P15"; 
+NET "led3" LOC = "P17"; 
+NET "led4" LOC = "P18"; 
+NET "led5" LOC = "P19"; 
+NET "led6" LOC = "P20"; 
+NET "led7" LOC = "P21"; 
+# ----------------- Ingress Network Bus (DIP Sw Bank A) --------- 
+NET "sw0" LOC = "P43"; 
+NET "sw1" LOC = "P44"; 
+NET "sw2" LOC = "P45"; 
+NET "sw3" LOC = "P46"; 
+NET "sw4" LOC = "P47"; 
+NET "sw5" LOC = "P48"; 
+NET "sw6" LOC = "P51"; 
+NET "sw7" LOC = "P52"; 
+ 
+# ------------ Administrator Defense Ruleset (DIP Sw Bank B) ---- 
+NET "fsw0" LOC = "P65"; 
+NET "fsw1" LOC = "P66"; 
+NET "fsw2" LOC = "P67"; 
+NET "fsw3" LOC = "P68"; 
+NET "fsw4" LOC = "P69"; 
+NET "fsw5" LOC = "P70"; 
+NET "fsw6" LOC = "P71"; 
+NET "fsw7" LOC = "P72"; 
+ 
